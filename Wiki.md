@@ -1,5 +1,3 @@
-# Wiki
-
 ## Project
 Daily Report System
 
