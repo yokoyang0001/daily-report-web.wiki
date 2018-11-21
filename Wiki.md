@@ -2,4 +2,7 @@
 Daily Report System
 
 ## Description
-This Project is Study to Scala.
+This project is for studying Scala, PlayFramework and Nuxt.js.
+
+## Functions
+coming soon...
